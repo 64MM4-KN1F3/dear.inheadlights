@@ -4,11 +4,11 @@ publishDate: 2026-12-23
 tags: ["Tech"]
 ---
 
-TLDR; Tealdeer is a smokin-fast replacement for the (li|u)nix command line util 'tldr'. Check it here: https://github.com/tealdeer-rs/tealdeer
+TLDR; Tealdeer is a smokin'-fast Rust-based replacement for the linux/unix command-line util 'tldr'. Check it's [docs here](https://docs.tealdeer.org), or [repo here](https://github.com/tealdeer-rs/tealdeer)
 
-I love `tldr` on the command, it very much help an 'approaching-old-head' person like me. Yes, an in-command-line AI suggestion thingamy (like that zsh thing [I tinkered with a little while back](https://dear.inheadlights.com/b/zsh-llm-suggestions/)) is great, but I personally need my own 'reinforcement learning', and `tldr` does seem to help to cram new command line formulations into my brain.
+I love `tldr` on the command-line. Succinct and useful command descriptions + examples. Yes, living-in-the-command-line AI suggestion script (like that zsh thing [I tinkered with a little while back](https://dear.inheadlights.com/b/zsh-llm-suggestions/)) is great, but I personally need my own 'reinforcement learning', and `tldr` does seem to help to cram new command line formulations/syntax into my brain and acts as the perfect fall-back when my memory doesn't serve.
 
-If you're coming in cold here, think of `tldr` as a concise, community-maintained alternative to googling a terminal command, or opening up pandora's box by putting `man` in front of it.
+If you're coming in cold here, think of `tldr` as a concise, community-maintained, alternative to googling a terminal command, or opening up pandora's box by putting `man` in front of it.
 
 Eg. I often forget the syntax for creating a symlink with `ln`:
 ```shell
@@ -36,13 +36,19 @@ me@computer ~ > tldr ln
 
 Super-helpful!
 
-I'm almost always forgetting the ordering. "Ah, yes, yes, the target comes first, then the instantiation of the link!"... Perhaps this is a safe convention in unix/linux-land, but there is always the occasional exception... 🤷‍♂️
+For some reason I'm almost always forgetting the ordering. "Ah, yes, yes, the target comes first, then the instantiation of the link!"... Perhaps this is a safe convention in unix/linux-land, but there is always the occasional exception... 🤷‍♂️
 
-The only thing I never loved about `tldr` was that it always seemed a little bit less-than-immediate. From my very brief testing of this Rust imlementation of tldr, that gripe may be solved.
+The only thing I never loved about `tldr` was that it always seemed a little bit less-than-immediate. From my very brief testing of this Rust implementation on Linux and MacOS, that gripe appears to have been addressed! 😃
 
-I'll be interested to see how it fairs on MacOS-flavour Unix when I get a moment.
+An FYI - Tealdeer does use 'tldr' as it's command name, so it's probably worth uninstalling your existing 'tldr' version prior to running `apt/brew/whatever install tealdeer`.
+Eg.
+```shell
+> brew uninstall tldr
+> brew install tealdeer
+```
 
-An FYI - Tealdeer does use 'tldr' as it's command name, so it's probably worth uninstalling your existing 'tldr' version prior to running `apt/brew/whatever install tealdeer`
+Thanks v. much to both the original TLDR creators/maintainers and the creator/lead of Tealdeer! ( [Danilo Bargen](https://blog.dbrgn.ch/about/), I believe )
+
 
 Tealdeer @ https://github.com/tealdeer-rs/tealdeer
 
